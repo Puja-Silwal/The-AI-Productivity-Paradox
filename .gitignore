@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.ipython/
+._*qa*/
+_final_qa_*/
+_stage5_docx_*/
+*.log
+*.tmp
+*.bak
+
+# Local/editor/session artefacts
+.vscode/
+.idea/
+data/raw/handover/
+source_materials/student/
+
+# Generated local test/export artefacts
+dashboard/.pytest_cache/
+outputs/_qa*/

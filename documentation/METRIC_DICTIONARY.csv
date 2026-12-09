@@ -1,0 +1,61 @@
+Metric_ID,Source_ID,Workbook_Sheet,Metric,Value,Unit,Population_or_Denominator,Date_or_Period,Question_or_Measure_Context,Status,Caveat
+BIST01,S01,BIST_2026,Businesses using at least one AI technology,32,%,UK businesses,2026,AI adoption,Verified,Compare with 2025 only after comparable wording is confirmed
+BIST02,S01,BIST_2026,Businesses reporting improved workforce productivity,71,%,AI adopters,2026,Self-reported workforce productivity impact,Verified,Not equivalent to measured output growth
+BIST03,S01,BIST_2026,Businesses reporting more efficient or flexible processes,60,%,AI adopters,2026,Self-reported process impact,Verified,Self-reported and conditional on adopter population
+BIST04,S01,BIST_2026,Businesses reporting overall productivity increase,50,%,AI adopters,2026,Overall productivity impact,Verified,Keep separate from workforce productivity item
+BIST05,S01,BIST_2026,Businesses reporting operating cost reduction,24,%,AI adopters,2026,Operating cost impact,Verified,Not a profit or productivity-share measure
+BIST06,S01,BIST_2026,Businesses reporting no immediate operating cost effect,64,%,AI adopters,2026,Operating cost impact,Verified,Immediate effect is not long-run effect
+BIST07,S01,BIST_2026,Businesses reporting operating cost increase,9,%,AI adopters,2026,Operating cost impact,Verified,Response category requires full table denominator check
+UKBDS01,S05,Table 49,AI-using businesses with formal written AI policy,5,%,AI-using UK businesses (unweighted base 1870),2025-10 to 2026-01,Does your business have a policy or guidelines regarding use/development of AI?,Verified,Central estimate; not 17% universal
+UKBDS02,S05,Table 49,AI-using businesses with informal AI policy/guidance,12,%,AI-using UK businesses (unweighted base 1870),2025-10 to 2026-01,Does your business have a policy or guidelines regarding use/development of AI?,Verified,Combined policy/guidance total is 17%; formal-only total is 5%
+UKBDS03,S05,Table 49,Small businesses 10-49 employees with formal written AI policy,17,%,AI-using small businesses; unweighted base 350,2025-10 to 2026-01,Does your business have a policy or guidelines regarding use/development of AI?,Verified,Population-specific source of the apparently contradictory 17%
+ONS08,S03,Figure 11,Training/retraining existing staff among businesses citing lack of expertise,62.0,%,Businesses citing lack of expertise barrier,latest wave,How is your business responding to lack of expertise?,Verified,Multiple response and subgroup denominator
+ONS09,S03,Figure 12,Businesses reporting more than half of workforce had AI training,11,%,Businesses with 10+ employees,latest wave,Training coverage,Verified,Not equivalent to training/retraining existing staff
+BIST08,S01,BIST_2026,AI adopters affected by limited skills expertise or knowledge,67,%,AI adopters,2026,Barrier to adoption/scale,Verified,Not a workforce training rate
+BIST09,S01,BIST_2026,AI adopters concerned about bias and lack of accuracy,56,%,AI adopters,2026,Trust/barrier measure,Verified,Not equivalent to formal governance absence
+BIST10,S01,BIST_2026,Businesses citing efficiency/productivity as main adoption driver,71,%,Businesses using or planning AI,2026,Adoption-driver question,Verified,Same value as BIST02 but different question and denominator
+ONS01,S03,ONS_2026,Businesses using at least one AI technology,12,%,Businesses with 10+ employees,Late 2023,AI adoption trend,Verified,Approximate baseline
+ONS02,S03,ONS_2026,Businesses using at least one AI technology,35,%,Businesses with 10+ employees,June 2026,BICS Wave 159 adoption,Verified,Approximate current point
+ONS03,S03,ONS_2026,Average number of AI technologies per adopting business,1.4,count,Businesses with 10+ employees using AI,Late 2023,Adoption intensity,Verified,Conditional on adopters
+ONS04,S03,ONS_2026,Average number of AI technologies per adopting business,1.6,count,Businesses with 10+ employees using AI,June 2026,Adoption intensity,Verified,Conditional on adopters
+ONS05,S03,ONS_2026,Large language models,18,%,Businesses with 10+ employees,June 2026,Technology type,Provisional,Confirm exact chart/table denominator
+ONS06,S03,ONS_2026,Visual content creation,16,%,Businesses with 10+ employees,June 2026,Technology type,Provisional,Confirm exact chart/table denominator
+ONS07,S03,ONS_2026,Data processing using machine learning,12,%,Businesses with 10+ employees,June 2026,Technology type,Provisional,Confirm exact chart/table denominator
+ONS08,S03,ONS_2026,Image processing using machine learning,6,%,Businesses with 10+ employees,June 2026,Technology type,Provisional,Confirm exact chart/table denominator
+ONS09,S03,ONS_2026,Robotics,2,%,Businesses with 10+ employees,June 2026,Technology type,Provisional,Confirm exact chart/table denominator
+ONS10,S03,ONS_2026,Other AI technologies,2,%,Businesses with 10+ employees,June 2026,Technology type,Provisional,Confirm exact chart/table denominator
+ONS11,S03,ONS_2026,AI adopters reporting extensive AI use,10,%,Businesses with 10+ employees already using AI,June 2026,Depth of use,Provisional,Conditional measure
+ONS12,S03,ONS_2026,Businesses where more than half of employees use AI daily,15,%,Businesses with 10+ employees,June 2026,Workforce penetration,Provisional,Requires exact ONS question wording
+ONS13,S03,ONS_2026,Information and communication businesses using AI,58,%,Information and communication businesses,June 2026,Sector adoption,Verified,Approximate sector rate
+ONS14,S03,ONS_2026,Construction businesses using AI,13,%,Construction businesses,June 2026,Sector adoption,Verified,Approximate sector rate
+ONS15,S03,ONS_2026,Businesses with 0-9 employees using AI,28,%,Businesses with 0-9 employees,June 2026,Business-size estimate,Provisional,Check whether source series includes this size band consistently
+ONS16,S03,ONS_2026,Businesses with 250+ employees using AI,49,%,Businesses with 250+ employees,June 2026,Business-size estimate,Provisional,Check exact size definitions
+ONS17,S03,ONS_2026,Employees using AI for work or education,55,%,Employed and self-employed individuals in Great Britain,May-June 2026,Individual use,Verified,Not comparable with business adoption
+ONS18,S03,ONS_2026,Businesses using at least one AI technology,35,%,Businesses with 10+ employees in UK,June 2026,Business adoption,Verified,Not comparable with ONS17
+ONS19,S03,ONS_2026,UK firms reporting use of at least one AI technology,71,%,Senior executive survey/firms,2026,NBER estimate reported by ONS,Provisional/exclude,Secondary estimate and different population
+ONS20,S03,ONS_2026,Businesses using AI to improve operations reporting no headcount change,63,%,Businesses using AI to improve operations; not sure/not applicable excluded,June 2026,Workforce headcount impact,Verified with caveat,Conditional measure; workbook wording was too broad
+ONS21,S03,ONS_2026,Businesses using AI to improve operations reporting decreased headcount,6,%,Businesses using AI to improve operations; not sure/not applicable excluded,June 2026,Workforce headcount impact,Verified with caveat,Conditional measure; does not prove AI caused reduction
+PWC01,S04,PwC_UK_2026,Used AI at work in past 12 months,56,%,UK workers,2026,Employee AI adoption,Verified,Whole worker sample
+PWC02,S04,PwC_UK_2026,Use AI daily at work,19,%,UK workers,2026,Employee AI adoption,Verified,Whole worker sample
+PWC03,S04,PwC_UK_2026,Senior executives used AI at work,85,%,UK senior executives,2026,Adoption by seniority,Verified,Subgroup denominator
+PWC04,S04,PwC_UK_2026,Managers used AI at work,73,%,UK managers,2026,Adoption by seniority,Verified,Subgroup denominator
+PWC05,S04,PwC_UK_2026,Non-managers used AI at work,35,%,UK non-managers,2026,Adoption by seniority,Verified,Subgroup denominator
+PWC06,S04,PwC_UK_2026,AI improved quality of work,70,%,UK workers using AI,2026,Employee outcome,Verified,AI-user denominator
+PWC07,S04,PwC_UK_2026,AI enables use of more skills,63,%,UK workers using AI,2026,Employee outcome,Verified,AI-user denominator
+PWC08,S04,PwC_UK_2026,AI increases value brought to employer,58,%,UK workers using AI,2026,Employee outcome,Verified,AI-user denominator
+PWC09,S04,PwC_UK_2026,Role complexity increased,45,%,UK workers using AI,2026,Workload/role outcome,Verified,AI-user denominator
+PWC10,S04,PwC_UK_2026,Workload increased,44,%,UK workers using AI,2026,Workload/role outcome,Verified,AI-user denominator
+PWC11,S04,PwC_UK_2026,Feel confident about increasing AI use,70,%,UK workers,2026,Sentiment,Verified,Whole worker sample unless source table says otherwise
+PWC12,S04,PwC_UK_2026,Feel fearful about increasing AI use,18,%,UK workers,2026,Sentiment,Verified,Whole worker sample unless source table says otherwise
+PWC13,S04,PwC_UK_2026,Feel energised about increasing AI use,72,%,UK workers,2026,Sentiment,Verified,Whole worker sample unless source table says otherwise
+PWC14,S04,PwC_UK_2026,Feel exhausted about increasing AI use,13,%,UK workers,2026,Sentiment,Verified,Whole worker sample unless source table says otherwise
+PWC15,S04,PwC_UK_2026,Feel empowered about increasing AI use,72,%,UK workers,2026,Sentiment,Verified,Whole worker sample unless source table says otherwise
+PWC16,S04,PwC_UK_2026,Feel powerless about increasing AI use,16,%,UK workers,2026,Sentiment,Verified,Whole worker sample unless source table says otherwise
+PWC17,S04,PwC_UK_2026,Fear negative consequences from experimenting with AI,16,%,UK workers,2026,Workplace barrier,Verified,Denominator requires source-table confirmation
+PWC18,S04,PwC_UK_2026,Employer limits access to AI tools,13,%,UK workers,2026,Workplace barrier,Verified,Denominator requires source-table confirmation
+PWC19,S04,PwC_UK_2026,Confused about employer AI policy,13,%,UK workers,2026,Workplace barrier,Verified,Denominator requires source-table confirmation
+PWC20,S04,PwC_UK_2026,Need more AI training or skills,12,%,UK workers,2026,Workplace barrier,Verified,Denominator requires source-table confirmation
+PWC_V2_STATUS,S04,PwC_UK_2026_Validated_v2.csv,All PwC v2 item-level outcomes,see v2 file,%,Source-specific documented populations,2026,Corrected schema with explicit denominator_status,Provisional,Values reconciled; technical item denominators unavailable in accessible release
+UKBDS01,S05,Main_Metrics,AI-using firms without a policy,17,%,Unresolved business-data survey subgroup,2026,Governance metric,Contradictory/excluded,Existing handover identifies a conflict between executive and detailed wording
+QJE01,S07,Not in workbook,AI assistance increased issues resolved per hour,15,%,5172 customer-support agents in one firm,Study period,Experimental/staggered rollout result,Verified contextual,Non-UK single-firm study; not combinable with UK survey percentages
+BOE01,S10,Not in workbook,January 2026 realised annual wage growth,4.4,%,Weighted DMP firms,Three months to Jan 2026,Macroeconomic context,Verified contextual,Not AI-specific

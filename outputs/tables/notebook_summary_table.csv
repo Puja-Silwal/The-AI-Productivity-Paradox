@@ -1,0 +1,8 @@
+metric_id,question_or_measure,value,population,denominator,status,source
+BIST26_WORKFORCE_PRODUCTIVITY,AI impacted employees overall productivity: improved,71,AI-using respondents,AI users,verified,BIST
+BIST26_PROCESS,AI made business processes more efficient/flexible,60,AI-using respondents,AI users,verified,BIST
+BIST26_PRODUCTIVITY,Overall productivity increase after AI adoption,50,AI-using respondents,AI users,verified,BIST
+BIST26_COST_REDUCTION,AI impact on operating costs: costs reduced,24,AI-using respondents,AI users,verified,BIST
+UKBDS_AI_POLICY_FORMAL,Total AI-using businesses: formal written policy,5,UK businesses using AI,,verified,UKBDS
+UKBDS_AI_POLICY_INFORMAL,Total AI-using businesses: informal policy/guidance,12,UK businesses using AI,,verified,UKBDS
+UKBDS_AI_POLICY_NONE,Total AI-using businesses: no policy,82,UK businesses using AI,,verified,UKBDS

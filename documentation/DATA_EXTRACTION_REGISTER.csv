@@ -1,0 +1,14 @@
+source_id,publication,table_or_question,measure_scope,extraction_status,notes
+S01,BIST 2026,Contents/Tables,"Adoption, productivity, process, cost, skills and trust measures",complete,Stage 5 validated; question-specific denominators retained
+S02,BIST 2025,Tables,Adoption comparison,partial,Instrument/wording comparability remains provisional
+S03,ONS 2023–2026,Figure 1,Adoption trend,complete,Extracted to ONS_adoption_trend.csv
+S03,ONS 2023–2026,Figure 2,Technology intensity,complete,Extracted to ONS_technology_intensity.csv
+S03,ONS 2023–2026,Figure 3,Industry adoption,complete,Extracted to ONS_sector_adoption.csv
+S03,ONS 2023–2026,Figure 5,Purpose by employment size,complete,Multiple responses
+S03,ONS 2023–2026,Figure 7,Headcount by size,complete,"Conditional, not causal"
+S03,ONS 2023–2026,Figure 8,Headcount by operations use,complete,"Conditional, not causal"
+S03,ONS 2023–2026,Figure 11,Training by expertise barrier,complete,Subgroup and multiple-response caveats
+S03,ONS 2023–2026,Figure 12,Training by size,complete,Multiple responses
+S04,PwC UK 2026,UK release/headlines,Employee experience outcomes,complete-provisional,v2 corrected; item denominators unavailable
+S05,UKBDS 2026,Table 49,Formal/informal/no policy,complete,17% contradiction resolved as population-specific
+S08,BoE January 2026,Monthly/quarterly DMP,Macro context,context-only,Excluded from AI outcome dashboard

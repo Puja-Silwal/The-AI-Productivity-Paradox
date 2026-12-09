@@ -1,0 +1,18 @@
+result_id,research_objective,source,variable_or_measure,numerical_result,population_denominator,interpretation,evidence_strength,limitation,paper_section,figure
+R01,Map value creation,ONS,AI adoption trend,11.9% to 34.9%,10+ employee businesses; weighted waves,AI diffusion is increasing,moderate,Repeated cross-sections not causal,4.1,Figure 1
+R02,Map value creation,BIST,Improved workforce productivity,71%,AI adopters; item-specific weighted base,Reported organisational value,moderate-strong,Not audited productivity or sharing,4.2,Figure 2
+R03,Map value creation,BIST,More efficient/flexible processes,60%,AI adopters; item-specific base,Reported process value,moderate,Separate construct from workforce productivity,4.2,Figure 2
+R04,Map value creation,BIST,Overall productivity increase,50%,AI adopters; item-specific base,Distinct reported outcome,moderate,Not merged with 71%,4.2,Figure 2
+R05,Map value creation,BIST,Operating cost reduction,24%,AI adopters; item-specific base,Reported cost outcome,moderate,Does not identify destination of savings,4.2,Figure 2
+R06,Distinguish employee experience,PwC,Improved work quality,70%,AI users/item base unavailable,Positive experience report,moderate-with-limitation,No joint distribution,4.3,Figure 3
+R07,Distinguish employee experience,PwC,More skills,63%,AI users/item base unavailable,Potential augmentation signal,moderate-with-limitation,Not pay/progression evidence,4.3,Figure 4
+R08,Distinguish employee experience,PwC,AI adds value to employer,58%,AI users/item base unavailable,Perceived employer value,moderate-with-limitation,Not organisational productivity,4.3,Figure 3
+R09,Distinguish employee experience,PwC,Role complexity increased,45%,AI users/item base unavailable,Possible intensification signal,moderate-with-limitation,No causal claim,4.3,Figure 4
+R10,Distinguish employee experience,PwC,Workload increased,44%,AI users/item base unavailable,Possible intensification signal,moderate-with-limitation,Cannot subtract from quality result,4.3,Figure 4
+R11,Identify conditions,UKBDS,Formal AI policy,5%,AI-using businesses; base 1870,Formalisation condition,weak-moderate,Presence not effectiveness,4.4,Figure 5
+R12,Identify conditions,UKBDS,Informal AI guidance,12%,AI-using businesses; base 1870,Formalisation condition,weak-moderate,Presence not participation,4.4,Figure 5
+R13,Identify conditions,BIST,Skills limitation,67%,AI adopters; item-specific base,Capability constraint,moderate,Not mechanism or training effect,4.4,Figure 6
+R14,Identify conditions,BIST,Bias/accuracy concern,56%,AI adopters; item-specific base,Trust/quality constraint,moderate,Not governance effectiveness,4.4,Figure 6
+R15,Provide employment context,ONS,No headcount change in operational-use group,63%,Conditional valid responses,Contextual employment pattern,weak-moderate,Not AI-caused,4.4,Figure 7
+R16,Provide employment context,ONS,Training by expertise barrier,Various subgroup percentages,Subgroup bases differ,Training context,moderate,Multiple responses/denominator differences,4.4,Figure 8
+R17,Test value distribution,All approved sources,Direct pay/hours/security/progression/autonomy/participation measure,None available,No common population,Value-sharing evidence gap,weak-absent,Employee experience cannot substitute for sharing,4.5,Figure 8/evidence map

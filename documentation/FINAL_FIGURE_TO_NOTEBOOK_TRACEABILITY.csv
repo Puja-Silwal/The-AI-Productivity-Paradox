@@ -1,0 +1,9 @@
+paper_figure,traceability_id,notebook_visualisation,notebook_cell,source,source_table_or_question,output_or_embedded_role,denominator_or_limitation,validation_status
+Figure 1,V01/N01,N01 ONS adoption trend,19,ONS,Figure 1 / figure1_adoption_trend.csv,Paper Figure 1 and static chart N01,Businesses with 10+ employees; weighted wave estimates; repeated cross-sections,PASS
+Figure 2,V05/N03,N03 BIST employer value and cost constructs,25,BIST/DSIT,2026 Tables; productivity/process/cost questions,Paper Figure 2 and BIST chart outputs,AI-using respondents; question-specific weighted bases; constructs remain separate,PASS
+Figure 3,V08/N10,N10 PwC quality and employer-value experience,37,PwC,Public release / PwC_UK_2026_Validated_v2.csv,Paper Figure 3 and filtered PwC chart,UK workers; item-specific denominators unavailable,PASS_WITH_LIMITATION
+Figure 4,V09/N11,N11 PwC work conditions,38,PwC,Public release / PwC_UK_2026_Validated_v2.csv,Paper Figure 4 and filtered PwC chart,UK workers; item-specific denominators unavailable,PASS_WITH_LIMITATION
+Figure 5,V12/N05,N05 UKBDS policy status,27,UKBDS,Table 49 Q_AI_POLICY,Paper Figure 5 and policy chart,"AI-using business population; total unweighted base 1,870; presence is not effectiveness",PASS
+Figure 6,V10/N12,N12 BIST skills and bias/accuracy constraints,39,BIST/DSIT,2026 Tables; skills and bias/accuracy measures,Paper Figure 6 and constraints chart,Question-specific bases; multiple-response caveat,PASS
+Figure 7,V07/N08,N08 ONS conditional headcount outcomes,35,ONS,Figure 8 / figure8_headcount_operations.csv,Paper Figure 7 and headcount chart,Conditional valid responses; not causal employment evidence,PASS
+Figure 8,V11/N09,N09 ONS training by expertise barrier,36,ONS,Figures 11-12 / training tables,Paper Figure 8 and training chart,Subgroup denominators differ; multiple responses permitted,PASS

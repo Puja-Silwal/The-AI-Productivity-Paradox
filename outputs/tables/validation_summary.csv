@@ -1,0 +1,7 @@
+dataset,file,rows,columns,null_cells,status
+BIST_2026,data\processed\BIST_2026_Validated.csv,9,15,0,pass
+BIST_2025_2026,data\processed\BIST_2025_2026_Comparison.csv,4,10,0,pass
+ONS_2023_2026,data\processed\ONS_2023_2026_Validated.csv,10,13,0,pass
+PwC_2026_v2,data\processed\PwC_UK_2026_Validated_v2.csv,20,15,0,pass
+UKBDS_2026,data\processed\UKBDS_2026_Validated.csv,4,14,0,pass
+BoE_context,data\processed\BoE_January_2026_Context.csv,2,13,0,pass

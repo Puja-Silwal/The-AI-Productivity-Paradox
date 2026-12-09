@@ -1,0 +1,3 @@
+metric_id,source_id,source_file,publication_date,fieldwork_period,measure,value,unit,population,weighting,status,caveat,transformation
+BOE_WAGE_GROWTH,BoE-DMP-Jan-2026,data/raw/official/BoE_January_2026/monthly-dmp-data-january-2026.xlsx,2026-02-05,2026-01-09 to 2026-01-23,Realised annual wage growth,4.4,percent,Decision Maker Panel businesses,weighted,verified,Macroeconomic context only; not AI-specific,rounded official release value
+BOE_EMPLOYMENT_GROWTH,BoE-DMP-Jan-2026,data/raw/official/BoE_January_2026/monthly-dmp-data-january-2026.xlsx,2026-02-05,2026-01-09 to 2026-01-23,Realised annual employment growth,-0.6,percent,Decision Maker Panel businesses,weighted,verified,Macroeconomic context only; not AI-specific,rounded official release value
