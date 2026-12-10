@@ -22,3 +22,25 @@ The five regenerated exports are 2100 x 1360 PNGs with source and methodological
 ## Reproducibility
 
 Run from the project root: `powershell -NoProfile -ExecutionPolicy Bypass -File src/regenerate_missing_paper_figures.ps1`. Inputs are the existing validated PwC and BIST CSVs and ONS derived tables. The script does not modify those inputs.
+
+## Update — 10 December 2026: Word compatibility and figure geometry
+
+A later technical review opened the DOCX in Microsoft Word, which the checks above did not do.
+Every committed version failed to open. Two defects were found and fixed with
+`python -m src.paper_figures --repair`. The paper's text was verified identical before and after
+(5,727 words).
+
+1. **Invalid XML namespace.** `word/document.xml` declared `xmlns:ns5="\n xmlns xml w"`, and two
+   Appendix A paragraphs were written as `<ns5:p>`. Word rejected the document. The paragraphs
+   are now standard `<w:p>` elements and the invalid declaration has been removed.
+2. **Distorted figures.** Figures 3, 4, 6, 7 and 8 were displayed at a 1.333 aspect ratio, but
+   their images are 1.544 (2100 × 1360 px), so they appeared about 16% taller than drawn. Display
+   heights were corrected and the 6-inch width kept.
+
+Figure 1 was also replaced with the corrected notebook export N01. The old export showed literal
+`<br>` HTML from the ONS download in its axis labels and had no zero baseline. Pixel size and
+values are unchanged.
+
+After these fixes, Word opens the paper (30 pages, 8 figures). `tests/test_paper.py` now checks
+that all eight embedded images hash-match their generators and that the DOCX has no namespace
+or aspect-ratio defects.
