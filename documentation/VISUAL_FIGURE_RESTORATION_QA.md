@@ -1,0 +1,24 @@
+# Visual figure restoration QA
+
+## Correction
+
+The authoritative paper is `paper/COM7203_Assessment2_80Plus_Final.docx`. Its figure media files 3, 4, 6, 7 and 8 were blank white PNGs (6,011 bytes each) despite traceability records pointing at notebook cells. The mapped notebook image exports are also blank. They were therefore **regenerated**, not represented as original exports, from the existing validated tables using the same metric selections recorded for notebook cells 37–39 and 35–36. The reproducible renderer is `src/regenerate_missing_paper_figures.ps1`.
+
+## Figure mapping and verification
+
+| Figure | Source / method | Paper image | QA status |
+|---|---|---|---|
+| 1 | ONS; existing traceability maps N01 cell 19 | `word/media/figure1.png` | Embedded PNG present and nonblank by sampled-pixel check; original-vs-paper exactness not re-evaluated in this correction. |
+| 2 | BIST; existing traceability maps N03 cell 25 | `word/media/figure2.png` | Embedded PNG present and nonblank by sampled-pixel check; original-vs-paper exactness not re-evaluated in this correction. |
+| 3 | PwC PWC06/PWC08; N10 cell 37; validated PwC v2 CSV | `outputs/charts/paper_restored/R03_PwC_quality_and_employer_value.png` | Regenerated; inserted; paper media equals renderer output. Denominators not reported in accessible project source. |
+| 4 | PwC PWC07/PWC09/PWC10/PWC20; N11 cell 38; validated PwC v2 CSV | `outputs/charts/paper_restored/R04_PwC_work_conditions.png` | Regenerated; inserted; paper media equals renderer output. PWC20 population differs from the other items; caveat printed on figure. |
+| 5 | UKBDS; existing traceability maps N05 cell 27 | `word/media/figure5.png` | Embedded PNG present and nonblank by sampled-pixel check; original-vs-paper exactness not re-evaluated in this correction. |
+| 6 | BIST skills/accuracy metrics; N12 cell 39; validated BIST CSV | `outputs/charts/paper_restored/R06_BIST_skills_and_accuracy_constraints.png` | Regenerated; inserted; paper media equals renderer output. Weighted estimates; question bases may differ and are not fully reported. |
+| 7 | ONS headcount conditional shares; N08 cell 35; project ONS table | `outputs/charts/paper_restored/R07_ONS_conditional_headcount.png` | Regenerated; inserted; paper media equals renderer output. Conditional valid-response bases differ; descriptive only. |
+| 8 | ONS training by expertise barrier; N09 cell 36; project ONS table | `outputs/charts/paper_restored/R08_ONS_training_by_expertise_barrier.png` | Regenerated; inserted; paper media equals renderer output. Subgroup bases differ and responses are multiple-response; not causal. |
+
+The five regenerated exports are 2100 × 1360 PNGs with source and methodological notes visible. Automated structural verification found all eight paper media assets present and nonblank using sampled pixels. This is not a page-by-page PDF inspection. The final PDF export and the requested Python test/notebook/dashboard runs were not completed in this pass; no successful result is claimed for them. Exact word counts and full original-vs-paper image similarity scoring remain unverified.
+
+## Reproducibility
+
+Run from the project root: `powershell -NoProfile -ExecutionPolicy Bypass -File src/regenerate_missing_paper_figures.ps1`. Inputs are the existing validated PwC and BIST CSVs and ONS derived tables. The script does not modify those inputs.
