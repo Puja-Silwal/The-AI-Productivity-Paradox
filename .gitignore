@@ -30,3 +30,6 @@ documentation/source_inspection.json
 # Office lock files and editor-extension runtime files
 ~$*
 dashboard/.github/
+
+# Private AI-use evidence (session transcripts) - attach to Moodle, do not publish
+ai_use/

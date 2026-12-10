@@ -39,7 +39,7 @@ src/                    Analysis pipeline (run as modules: python -m src.<name>)
 notebooks/              COM7203_Complete_Data_Analysis.ipynb — the analytical narrative
 dashboard/              Five-page Plotly Dash application (+ tests)
 outputs/tables/         Derived tables      outputs/charts/  Generated figures
-paper/                  COM7203_Assessment2_80Plus_Final.docx (authoritative) + .md/.txt
+paper/                  COM7203_Assessment2_Final_Submission.md (source) -> .docx -> .pdf (final); earlier drafts kept
 documentation/          Methodology, source register, metric dictionary, audit records
 tests/                  Source reconciliation, pipeline, reproducibility and paper tests
 ```
@@ -79,25 +79,35 @@ $py = ".\.venv\Scripts\python.exe"
 & $py -m src.complete_analysis       # ONS tables, C01–C12 charts (PNG + SVG), catalogue
 & $py -m jupyter nbconvert --to notebook --execute --inplace notebooks/COM7203_Complete_Data_Analysis.ipynb
 & $py -m dashboard.export_figures    # static dashboard exports (PNG 200 dpi + SVG)
-powershell -File src/regenerate_missing_paper_figures.ps1   # paper Figures 3, 4, 6, 7, 8 (Windows only)
-& $py -m src.paper_figures           # confirm all 8 paper figures match their generators
+& $py -m src.paper_evidence          # BIST/UKBDS detail tables, ONS trend robustness and sector dispersion
+& $py -m src.paper_charts            # paper Figures 1–7 (outputs/charts/paper/P01–P07)
+& $py -m src.build_paper             # paper DOCX from paper/COM7203_Assessment2_Final_Submission.md
+& $py -m src.paper_figures           # confirm all 7 embedded figures match their generators
+& $py -m src.word_count              # word count by section (brief: ~4,000 excluding abstract, references, appendices)
 ```
 
+The PDF is exported from the DOCX by Microsoft Word (File > Save As > PDF); Word is not
+scriptable on every platform, so the PDF is committed alongside the DOCX.
+
 All generators are deterministic: re-running them reproduces the committed charts and tables
-byte-for-byte (enforced by `tests/test_reproducibility.py`).
+byte-for-byte (enforced by `tests/test_reproducibility.py`, `tests/test_paper_evidence.py` and
+`tests/test_build_paper.py`).
 
 ### Paper figures
 
-| Paper | Generated file | Generator |
+| Paper | Generated file | Data |
 |---|---|---|
-| Figure 1 | `outputs/charts/notebook/N01_ONS_adoption_trend.png` | notebook |
-| Figure 2 | `outputs/charts/notebook/N03_BIST_value_cost.png` | notebook |
-| Figures 3, 4, 6, 7, 8 | `outputs/charts/paper_restored/R0*.png` | `src/regenerate_missing_paper_figures.ps1` |
-| Figure 5 | `outputs/charts/notebook/N05_UKBDS_policy.png` | notebook |
+| Figure 1 | `outputs/charts/paper/P01_ONS_adoption_trend.png` | ONS Figure 1 |
+| Figure 2 | `outputs/charts/paper/P02_BIST_reported_impacts.png` | BIST Tables 65 and 68 |
+| Figure 3 | `outputs/charts/paper/P03_PwC_employee_experience.png` | PwC release |
+| Figure 4 | `outputs/charts/paper/P04_BIST_constraints.png` | BIST Table 60 |
+| Figure 5 | `outputs/charts/paper/P05_UKBDS_policy_by_size.png` | UKBDS Table 49 with published 95% limits |
+| Figure 6 | `outputs/charts/paper/P06_ONS_headcount_by_purpose.png` | ONS Figure 8 |
+| Figure 7 | `outputs/charts/paper/P07_ONS_training_by_barrier.png` | ONS Figure 11 |
 
 `python -m src.paper_figures` exits non-zero if any embedded image differs from its generated
-file or if the DOCX has structural defects; `--embed` copies regenerated images into the paper
-(same pixel size only), `--repair` fixes namespace or aspect-ratio defects without changing text.
+file or if the DOCX has structural defects. The earlier V-, N- and R-series charts remain as
+pipeline and notebook outputs but are no longer used in the paper.
 
 ## Dashboard
 
@@ -121,7 +131,7 @@ Hover shows population, base and validation status. The chart toolbar exports SV
 .\.venv\Scripts\python.exe -m pytest                       # full suite (~2 min)
 .\.venv\Scripts\python.exe -m pytest -m "not slow"         # fast subset (no ODS parsing / notebook run)
 .\.venv\Scripts\python.exe -m pytest --cov                 # with coverage
-.\.venv\Scripts\ruff.exe check dashboard src/common.py src/complete_analysis.py src/stage5_execute.py src/paper_figures.py tests
+.\.venv\Scripts\ruff.exe check dashboard src/common.py src/complete_analysis.py src/stage5_execute.py src/paper_figures.py src/paper_evidence.py src/paper_charts.py src/build_paper.py src/word_count.py tests
 ```
 
 The suite checks:
@@ -131,7 +141,8 @@ The suite checks:
 - dashboard validation, filters, navigation and live HTTP serving;
 - notebook execution from a fresh kernel;
 - byte-stable regeneration of the outputs;
-- the paper's figure provenance and Word compatibility.
+- the paper's figure provenance and Word compatibility;
+- the paper's source-table detail, chart regeneration and DOCX build from Markdown.
 
 Results are in `documentation/TECHNICAL_QA_REPORT.md`.
 

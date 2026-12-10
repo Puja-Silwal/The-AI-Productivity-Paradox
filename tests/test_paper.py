@@ -12,7 +12,7 @@ from src import paper_figures
 
 def test_every_embedded_figure_matches_its_generator():
     rows = paper_figures.check()
-    assert len(rows) == 8
+    assert len(rows) == len(paper_figures.FIGURES) == 7
     assert [r["source"] for r in rows if not r["match"]] == []
 
 

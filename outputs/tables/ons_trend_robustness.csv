@@ -1,0 +1,18 @@
+specification,unit,slope,r_squared
+First wave (Sep 2023),percent,11.9,
+Latest wave (Jun 2026),percent,34.9,
+Ratio latest/first,ratio,2.933,
+"Linear trend, all 12 waves",percentage points per year,8.767,0.973
+"Linear trend, first 6 waves (Sep 2023-Dec 2024)",percentage points per year,5.765,0.94
+"Linear trend, last 6 waves (Mar 2025-Jun 2026)",percentage points per year,10.78,0.981
+"Log-odds trend, all 12 waves",log-odds per year,0.536,0.989
+"Log-odds trend, first 6 waves",log-odds per year,0.459,0.946
+"Log-odds trend, last 6 waves",log-odds per year,0.543,0.972
+Year-on-year change to Sep 2024,percentage points,5.9,
+Year-on-year change to Dec 2024,percentage points,6.4,
+Year-on-year change to Mar 2025,percentage points,6.8,
+Year-on-year change to Jun 2025,percentage points,10.3,
+Year-on-year change to Sep 2025,percentage points,9.4,
+Year-on-year change to Dec 2025,percentage points,10.5,
+Year-on-year change to Mar 2026,percentage points,11.5,
+Year-on-year change to Jun 2026,percentage points,9.8,
