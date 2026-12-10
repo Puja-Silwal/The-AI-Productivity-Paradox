@@ -11,3 +11,7 @@ body { margin:0; background:#f4f7fb; color:var(--ink); font-family:Arial, sans-s
 .method-note { background:#edf3ff; border-left:4px solid var(--blue); color:#31415d; padding:13px 15px; margin-top:18px; line-height:1.45; font-size:12px; }
 .evidence-table { background:white; margin-top:18px; font-size:13px; }.evidence-table td,.evidence-table th { vertical-align:top; }
 @media (max-width:800px) { .sidebar { position:static; width:100%; }.app-shell { display:block; }.content { margin-left:0; width:100%; padding:24px; }.card-grid { grid-template-columns:1fr; } }
+.nav-button.active { background:#2563eb; font-weight:600; }
+.nav-button:focus-visible { outline:2px solid #93c5fd; outline-offset:2px; }
+.filter-row { margin:4px 0 10px; }
+.filter-label { display:block; color:var(--muted); font-size:12px; font-weight:600; margin-bottom:4px; }
