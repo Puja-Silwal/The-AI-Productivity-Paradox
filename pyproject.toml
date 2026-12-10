@@ -1,0 +1,34 @@
+[project]
+name = "com7203-ai-productivity-dividend"
+version = "1.1.0"
+description = "COM7203 Assessment 2: source-specific descriptive analysis of AI productivity gains for UK employers and employees."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "dashboard/tests"]
+addopts = "-ra"
+markers = [
+    "slow: reads the original ODS workbooks or executes the notebook (deselect with -m 'not slow')",
+]
+filterwarnings = [
+    "ignore::DeprecationWarning:jupyter_client.*",
+    "ignore:Proactor event loop:RuntimeWarning",
+]
+
+[tool.coverage.run]
+source = ["dashboard", "src"]
+omit = [
+    "dashboard/tests/*",
+    # One-off stage audit/report builders kept for provenance; not part of the pipeline.
+    "src/build_*.py",
+    "src/stage7_verify.py",
+    "src/data_cleaning.py",
+]
+
+[tool.ruff]
+line-length = 140
+extend-exclude = ["notebooks", "powerbi", "_stage5_docx_*"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "E702", "E701"]

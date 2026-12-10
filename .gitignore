@@ -20,3 +20,13 @@ source_materials/student/
 # Generated local test/export artefacts
 dashboard/.pytest_cache/
 outputs/_qa*/
+
+# Coverage and generated validation reports
+.coverage
+htmlcov/
+documentation/validation_results.json
+documentation/source_inspection.json
+
+# Office lock files and editor-extension runtime files
+~$*
+dashboard/.github/

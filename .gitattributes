@@ -1,0 +1,9 @@
+# Official source downloads must stay byte-identical to the published files
+# (verified against data/raw/official/SHA256SUMS), so no end-of-line conversion.
+data/raw/** -text
+
+*.png  binary
+*.docx binary
+*.pdf  binary
+*.ods  binary
+*.xlsx binary
