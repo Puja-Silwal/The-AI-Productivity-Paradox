@@ -1,5 +1,5 @@
 metric_id,source_id,year,value,unit,population,denominator,weighting,status,comparability_note
 BIST_ADOPTION,BIST-2025,2025,16,percent,UK organisations surveyed,all respondents,weighted,verified,Same broad construct but survey instruments and fieldwork differ; do not infer causal change
-BIST_ADOPTION,BIST-2026,2026,32,percent,UK organisations surveyed,all respondents,weighted,verified,Same broad construct but survey instruments and fieldwork differ; treat trend as indicative pending full question harmonisation
+BIST_ADOPTION,BIST-2026,2026,32,percent,UK organisations surveyed,all respondents,weighted,provisional,2026 value not reproducible from ODS Table 3 (29% adopted + 5% adopting); instruments and fieldwork also differ; do not infer change
 BIST_WORKFORCE_PRODUCTIVITY,BIST-2026,2026,71,percent,AI-using respondents,AI users,weighted,verified,No directly harmonised 2025 value retained in this table
 BIST_COST_REDUCTION,BIST-2026,2026,24,percent,AI-using respondents,AI users,weighted,verified,No directly harmonised 2025 value retained in this table

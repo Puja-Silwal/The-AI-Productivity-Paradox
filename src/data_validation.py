@@ -4,7 +4,9 @@ Checks are intentionally conservative. A warning is preferable to silently
 repairing an official value. No statistical inference is performed.
 """
 from __future__ import annotations
-import csv, json
+
+import csv
+import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
