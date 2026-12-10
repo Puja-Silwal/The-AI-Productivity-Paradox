@@ -2,9 +2,10 @@
 
 ## Current stage
 
-Stage 2: evidence foundation. No final analysis, Power BI development or advanced modelling is authorised yet.
+Complete. The workflow below has been implemented; see `README.md` for the commands that
+reproduce every output and `documentation/TECHNICAL_QA_REPORT.md` for the latest verification.
 
-## Planned workflow
+## Workflow
 
 1. Preserve original files.
 2. Acquire official source tables in a later approved stage.
