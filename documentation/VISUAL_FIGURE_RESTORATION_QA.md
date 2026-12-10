@@ -2,7 +2,7 @@
 
 ## Correction
 
-The authoritative paper is `paper/COM7203_Assessment2_80Plus_Final.docx`. Its figure media files 3, 4, 6, 7 and 8 were blank white PNGs (6,011 bytes each) despite traceability records pointing at notebook cells. The mapped notebook image exports are also blank. They were therefore **regenerated**, not represented as original exports, from the existing validated tables using the same metric selections recorded for notebook cells 37–39 and 35–36. The reproducible renderer is `src/regenerate_missing_paper_figures.ps1`.
+The authoritative paper is `paper/COM7203_Assessment2_80Plus_Final.docx`. Its figure media files 3, 4, 6, 7 and 8 were blank white PNGs (6,011 bytes each) despite traceability records pointing at notebook cells. The mapped notebook image exports are also blank. They were therefore **regenerated**, not represented as original exports, from the existing validated tables using the same metric selections recorded for notebook cells 37-39 and 35-36. The reproducible renderer is `src/regenerate_missing_paper_figures.ps1`.
 
 ## Figure mapping and verification
 
@@ -17,7 +17,7 @@ The authoritative paper is `paper/COM7203_Assessment2_80Plus_Final.docx`. Its fi
 | 7 | ONS headcount conditional shares; N08 cell 35; project ONS table | `outputs/charts/paper_restored/R07_ONS_conditional_headcount.png` | Regenerated; inserted; paper media equals renderer output. Conditional valid-response bases differ; descriptive only. |
 | 8 | ONS training by expertise barrier; N09 cell 36; project ONS table | `outputs/charts/paper_restored/R08_ONS_training_by_expertise_barrier.png` | Regenerated; inserted; paper media equals renderer output. Subgroup bases differ and responses are multiple-response; not causal. |
 
-The five regenerated exports are 2100 × 1360 PNGs with source and methodological notes visible. Automated structural verification found all eight paper media assets present and nonblank using sampled pixels. This is not a page-by-page PDF inspection. The final PDF export and the requested Python test/notebook/dashboard runs were not completed in this pass; no successful result is claimed for them. Exact word counts and full original-vs-paper image similarity scoring remain unverified.
+The five regenerated exports are 2100 x 1360 PNGs with source and methodological notes visible. Automated structural verification found all eight paper media assets present and nonblank using sampled pixels and matched all eight embedded image SHA-256 hashes to their mapped export. Appendix A was restored in the DOCX from the existing project traceability text because the DOCX heading had no content. This is not a page-by-page PDF inspection. The final PDF export and the requested Python test/notebook/dashboard runs were not completed in this pass; no successful result is claimed for them. Word counts are reported separately in `documentation/FINAL_COMPLETION_STATUS.md` using an explicit XML text-token method.
 
 ## Reproducibility
 
