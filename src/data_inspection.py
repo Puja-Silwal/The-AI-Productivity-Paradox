@@ -5,7 +5,11 @@ The script is read-only: it inventories source files and reports structure; it d
 not alter raw data or infer missing observations.
 """
 from __future__ import annotations
-import csv, hashlib, json, zipfile
+
+import csv
+import hashlib
+import json
+import zipfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]

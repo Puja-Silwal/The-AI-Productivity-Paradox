@@ -1,5 +1,5 @@
 source_id,publication,table_or_question,measure_scope,extraction_status,notes
-S01,BIST 2026,Contents/Tables,"Adoption, productivity, process, cost, skills and trust measures",complete,Stage 5 validated; question-specific denominators retained
+S01,BIST 2026,"Tables 3, 60, 65, 67, 68, 78","Adoption, productivity, process, cost, skills and trust measures",complete,"Values reconciled to raw ODS by tests/test_source_reconciliation.py; 32% adoption field is provisional (Table 3: 29% adopted, 5% adopting)"
 S02,BIST 2025,Tables,Adoption comparison,partial,Instrument/wording comparability remains provisional
 S03,ONS 2023–2026,Figure 1,Adoption trend,complete,Extracted to ONS_adoption_trend.csv
 S03,ONS 2023–2026,Figure 2,Technology intensity,complete,Extracted to ONS_technology_intensity.csv
@@ -10,5 +10,5 @@ S03,ONS 2023–2026,Figure 8,Headcount by operations use,complete,"Conditional, 
 S03,ONS 2023–2026,Figure 11,Training by expertise barrier,complete,Subgroup and multiple-response caveats
 S03,ONS 2023–2026,Figure 12,Training by size,complete,Multiple responses
 S04,PwC UK 2026,UK release/headlines,Employee experience outcomes,complete-provisional,v2 corrected; item denominators unavailable
-S05,UKBDS 2026,Table 49,Formal/informal/no policy,complete,17% contradiction resolved as population-specific
+S05,UKBDS 2026,Table 49,Formal/informal/no policy,complete,"17% contradiction resolved as population-specific (small businesses, base 350)"
 S08,BoE January 2026,Monthly/quarterly DMP,Macro context,context-only,Excluded from AI outcome dashboard

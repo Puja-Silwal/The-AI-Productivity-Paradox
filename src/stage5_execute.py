@@ -5,14 +5,24 @@ tables, and produces descriptive charts only. It never merges respondents or
 calculates a productivity-dividend score.
 """
 from __future__ import annotations
+
 import csv
 from pathlib import Path
-import pandas as pd
+
 import matplotlib
+import pandas as pd
+
 matplotlib.use("Agg")
+import sys
+
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from src.common import ons_wave_short_label  # noqa: E402
+from src.complete_analysis import parse_ons  # noqa: E402
+
 PROCESSED = ROOT / "data" / "processed"
 RAW = ROOT / "data" / "raw" / "official"
 OUT_TABLES = ROOT / "outputs" / "tables"
@@ -54,18 +64,18 @@ def main() -> None:
         frame.to_csv(OUT_TABLES / f"{name}_validated_copy.csv", index=False)
     pd.DataFrame(validation).to_csv(OUT_TABLES / "validation_summary.csv", index=False)
 
-    # V01: complete ONS adoption trend from official chart CSV.
-    raw = pd.read_csv(RAW / "ONS_2023_2026" / "figure1_adoption_trend.csv", header=8,
-                      names=["period", "adoption_percent"])
-    raw = raw.dropna(subset=["period", "adoption_percent"])
-    raw["adoption_percent"] = pd.to_numeric(raw["adoption_percent"])
+    # V01: complete ONS adoption trend from official chart CSV. Uses the shared
+    # parser: a fixed `header=8` read silently dropped the first two waves
+    # because the quoted multi-line notes shift pandas' line count.
+    raw = parse_ons(write=False)["adoption_trend"]
     raw.to_csv(OUT_TABLES / "ONS_adoption_trend.csv", index=False)
     fig, ax = plt.subplots(figsize=(12, 7))
-    ax.plot(raw["period"], raw["adoption_percent"], marker="o", color="#1f4e79")
+    ax.plot(range(len(raw)), raw["adoption_percent"], marker="o", color="#1f4e79")
     ax.set_title("UK businesses reporting AI use, 2023–2026")
     ax.set_ylabel("Percentage of businesses (%)")
-    ax.set_xlabel("ONS BICS wave")
-    ax.tick_params(axis="x", rotation=55, labelsize=8)
+    ax.set_ylim(0, 100)
+    ax.set_xticks(range(len(raw)), [ons_wave_short_label(x) for x in raw["period"]], rotation=45, ha="right", fontsize=8)
+    ax.set_xlabel("ONS BICS wave (fieldwork start; two-week waves)")
     ax.text(0.01, -0.30, "Source: ONS Figure 1. Businesses with 10+ employees; weighted wave estimates; not a panel.", transform=ax.transAxes, fontsize=8)
     save_chart(fig, "V01_ONS_adoption_trend.png")
 
